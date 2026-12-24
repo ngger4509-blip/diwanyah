@@ -81,7 +81,7 @@ Render → your service → **Environment** → set `CORS_ORIGINS` to the exact 
 (it redeploys). Several domains are comma-separated. Vercel *preview* URLs are different origins and will
 be refused unless you list them.
 
-`NEXT_PUBLIC_*` values are baked in at build time: after changing one, **redeploy** on Vercel.
+`NEXT_PUBLIC_*` values are baked in at build time: after changing one, **redeploy** the frontend (Vercel or Netlify).
 
 ## Free-tier limits to know
 - Render's free service sleeps after 15 idle minutes; the next visit takes about a minute to wake it.
